@@ -18,6 +18,8 @@ $(PROG): $(PROG).o
 install: $(PROG)
 	install -d $(INSTALL_DIR)/usr/bin
 	install -m 0755 $(PROG) $(INSTALL_DIR)/usr/bin/
+	install -d $(INSTALL_DIR)/etc/init.d
+	install -m 0755 esme-gpio26-toggle $(INSTALL_DIR)/etc/init.d/
 
 # Suppression des objets et du programme generes
 clean:
